@@ -1,8 +1,8 @@
 # Customer Churn Analysis
-## project Overview 
+## Project Overview 
 This Project Focuses On Exploratory Data Analysis (EDA) Key Factor Influencing Customer Churn.
 
-## tech Stack Used
+## Tech Stack Used
 * Python (Pandas, NumPy)
 * Data Visualization (Matplotlib, Seaborn)
 
